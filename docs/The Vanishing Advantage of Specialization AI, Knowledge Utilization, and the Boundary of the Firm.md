@@ -1,9 +1,5 @@
 # The Vanishing Advantage of Specialization: AI, Knowledge Utilization, and the Boundary of the Firm
 
-Luis Garicano (London School of Economics) 
-
-# The Vanishing Advantage of Specialization: AI, Knowledge Utilization, and the Boundary of the Firm
-
 Luis Garicano
 London School of Economics 
 
