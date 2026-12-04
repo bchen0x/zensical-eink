@@ -12,7 +12,8 @@ site_name = "Documentation"
 
 nav = [
   "Automation and New Tasks How Technology Displaces and Reinstates Labor.md",
-  "The Vanishing Advantage of Specialization AI, Knowledge Utilization, and the Boundary of the Firm.md"
+  "The Vanishing Advantage of Specialization AI, Knowledge Utilization, and the Boundary of the Firm.md",
+  "docs/Automation and Jobs When Technology Boosts Employment.md",
 ]
 
 extra_css = ["stylesheets/extra.css"]
