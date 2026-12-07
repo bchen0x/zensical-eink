@@ -15,7 +15,8 @@ nav = [
   "The Vanishing Advantage of Specialization AI, Knowledge Utilization, and the Boundary of the Firm.md",
   "Automation and Jobs When Technology Boosts Employment.md",
   "Artificial Intelligence and Jobs The Role of Demand.md",
-  "AI and Our Economic Future.md"
+  "AI and Our Economic Future.md",
+  "Why Are There Still So Many Jobs The History and Future of Workplace Automation.md"
 ]
 
 extra_css = ["stylesheets/extra.css"]
